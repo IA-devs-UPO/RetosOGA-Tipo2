@@ -1,0 +1,6 @@
+ortools>=9.12.4544
+networkx>=3.2.1
+pulp>=2.7.0
+numpy>=1.26.4
+pandas>=2.2.0
+scipy>=1.12.0
